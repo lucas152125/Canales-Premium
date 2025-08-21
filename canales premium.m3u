@@ -1,0 +1,2002 @@
+#EXTM3U
+#EXTINF:0,Azteca Uno (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a025/index.m3u8
+#EXTINF:0,Azteca Internacional (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a00l/index.m3u8
+#EXTINF:0,Azteca Internacional (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a01j/index.m3u8
+#EXTINF:0,Azteca Internacional (Col0)
+#EXTGRP:General
+http://181.78.109.48:8000/play/a04f/index.m3u8
+#EXTINF:0,Azteca Guate (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca015/index.m3u8
+#EXTINF:0,Azteca Guate (Col0)
+#EXTGRP:General
+http://181.78.109.48:8000/play/a042/index.m3u8
+#EXTINF:0,Azteca Honduras (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a02g/index.m3u8
+#EXTINF:0,Azteca Uno HD (X1)
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
+#EXTINF:0,Azteca Guate HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a00n/index.m3u8
+#EXTINF:0,ADN 40 HD
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:0,ADN 40 HD (X1)
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:0,Las Estrellas (Mx)
+#EXTGRP:General
+http://181.78.105.146:2000/play/a00g/index.m3u8
+#EXTINF:0,Las Estrellas mx (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca014/index.m3u8
+#EXTINF:0,Las Estrellas mx HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a00a/index.m3u8
+#EXTINF:0,Las Estrellas mx 12 HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a00h/index.m3u8
+#EXTINF:0,Imagen TV (Mx)
+#EXTGRP:General
+http://181.78.105.146:2000/play/a00h/index.m3u8
+#EXTINF:0,Milenio TV HD (X1)
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
+#EXTINF:0,Canal 5 mx HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a009/index.m3u8
+#EXTINF:0,Canal 6 (Mx)
+#EXTGRP:General
+http://181.78.105.146:2000/play/a039/index.m3u8
+#EXTINF:0,Canal 6+ (Mx)
+#EXTGRP:General
+http://181.78.105.146:2000/play/a039/index.m3u8
+#EXTINF:0,Canal 6 HD
+#EXTGRP:General
+http://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:0,Canal 6+ HD
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/5c54d38ca392a5119bb0aa0d.m3u8
+#EXTINF:0,Azteca 7 (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a006/index.m3u8
+#EXTINF:0,Azteca 7 HD (Hon3)
+#EXTGRP:General
+http://190.92.10.66:4000/play/a007/index.m3u8
+#EXTINF:0,Azteca 7 HD (X1)
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
+#EXTINF:0,A Más+ (X1)
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8
+#EXTINF:0,AzClic HD (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a084/index.m3u8
+#EXTINF:0,Azcorazon (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a00a/index.m3u8
+#EXTINF:0,Azcorazon (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca020/index.m3u8
+#EXTINF:0,Canal 8 HD
+#EXTGRP:General
+http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:0,Canal 11 HD
+#EXTGRP:General
+https://vivo.Canaloncelive.tv/alivepkgr3/ngrp:cepro_all/playlist.m3u8
+#EXTINF:0,+Plus Life TV (Per1)
+#EXTGRP:General
+http://177.53.155.236:8000/play/a09o/index.m3u8
+#EXTINF:0,Telemundo 51 HD (Hon3)
+#EXTGRP:General
+http://190.92.10.66:4000/play/a004/index.m3u8
+#EXTINF:0,Telemundo 51 HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a00y/index.m3u8
+#EXTINF:0,Telemundo 51 HD (Usa1)
+#EXTGRP:General
+http://72.76.116.158:8000/play/a07a/index.m3u8
+#EXTINF:0,Telemundo I (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a009/index.m3u8
+#EXTINF:0,Telemundo I (Col0)
+#EXTGRP:General
+http://181.78.23.26:45000/play/a01t
+#EXTINF:0,Telemundo I HD (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a07z/index.m3u8
+#EXTINF:0,Univision (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca106/index.m3u8
+#EXTINF:0,Univision HD (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a078/index.m3u8
+#EXTINF:0,UNIVISION MIAMI HD (Hon3)
+#EXTGRP:General
+http://190.92.10.66:4000/play/a005/index.m3u8
+#EXTINF:0,UNIVISION MIAMI HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a00w/index.m3u8
+#EXTINF:0,NBC EAST USA HD (L22)
+#EXTGRP:General
+http://fl1.moveonjoy.com/NBC_EAST/index.m3u8
+#EXTINF:0,Unicable (Mx)
+#EXTGRP:General
+http://181.78.105.146:2000/play/a08f/index.m3u8
+#EXTINF:0,Unicable  HD (Hon2)
+#EXTGRP:General
+http://45.68.35.218:4001/play/a014/index.m3u8
+#EXTINF:0,Telenovelas (1) (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca019/index.m3u8
+#EXTINF:0,Telenovelas (1) (Hon1)
+#EXTGRP:General
+http://200.115.96.61:9090/play/a07d/index.m3u8
+#EXTINF:0,Telenovelas (Col0)
+#EXTGRP:General
+http://181.78.23.26:45000/play/a04t
+#EXTINF:0,Telenovelas (Col4)
+#EXTGRP:General
+http://190.60.37.154:45000/play/a01b/index.m3u8
+#EXTINF:0,Telenovelas (Ecua1)
+#EXTGRP:General
+http://170.244.209.135:8000/play/a07n/index.m3u8
+#EXTINF:0,POP TV
+#EXTGRP:General
+https://5ca3e84a76d30.streamlock.net/gpacifico3/smil:obregon.smil/playlist.m3u8
+#EXTINF:0,Caracol TV (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca067/index.m3u8
+#EXTINF:0,Caracol TV (Col0)
+#EXTGRP:General
+http://181.78.23.26:45000/play/a02g
+#EXTINF:0,RCN Novelas (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a00z/index.m3u8
+#EXTINF:0,Canal RCN (Col0)
+#EXTGRP:General
+http://181.78.23.26:45000/play/a02h
+#EXTINF:0,Canal RCN HD (Colx)
+#EXTGRP:General
+http://179.189.222.226:8000/play/ch59
+#EXTINF:0,Pasiones HD (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a077/index.m3u8
+#EXTINF:0,AMX Noticias HD
+#EXTGRP:General
+https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
+#EXTINF:0,BBC World (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a092/index.m3u8
+#EXTINF:0,CNN Esp (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a00m/index.m3u8
+#EXTINF:0,CNN Int (Gua4)
+#EXTGRP:General
+http://45.186.106.207:8000/play/a06q/index.m3u8
+#EXTINF:0,MVS TV (Mx)
+#EXTGRP:General
+http://181.78.105.146:2000/play/a03b/index.m3u8
+#EXTINF:0,MVS TV HD
+#EXTGRP:General
+https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)
+#EXTINF:0,France24 (Ecua2)
+#EXTGRP:General
+http://45.71.37.194:8010/play/a0jd/index.m3u8
+#EXTINF:0,France24 (Col9)
+#EXTGRP:General
+http://181.78.109.48:8000/play/a028/index.m3u8
+#EXTINF:0,DW Español HD
+#EXTGRP:General
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+#EXTINF:0,Antena 3 (Gua1)
+#EXTGRP:General
+http://200.115.120.1:8000/play/ca018/index.m3u8
+#EXTINF:0,Noticias Caracol Colombia HD (TDT esp)
+#EXTGRP:General
+https://mdstrm.com/live-stream-playlist/632391734be92a791e2750e6.m3u8
+#EXTINF:0,RT en Español HD (X1)
+#EXTGRP:General
+https://rt-esp.rttv.com/live/rtesp/playlist_1600Kb.m3u8
+#EXTINF:0,Estrella TV HD
+#EXTGRP:General
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:0,Estrella News HD
+#EXTGRP:General
+https://estrellanews-plex.amagi.tv/playlist.m3u8
+#EXTINF:0,Estrella News HD
+#EXTGRP:General
+https://estrella-news-oando.amagi.tv/playlist.m3u8
+#EXTINF:0,Teleritmo (X1)
+#EXTGRP:Musical
+http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+#EXTINF:0,Teleritmo (X1)
+#EXTGRP:Musical
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?uid=s9Ns1pDpzADqzOi8Qc2GY4fYDVDEmGtq&sid=H35JGFJtTorKu8yyo7nztAy4KIUVgJkx&pid=uf6dMZlhGP30u0KO5TmWpO8utXYJqOKN&an=screen&at=web-app&av=v5.2.278&ref=https%3A%2F%2Fwww.multimedios.com%2F&res=774x387&without_cookies=false&listenerid=&dnt=true
+#EXTINF:0,BANDAMAX (Hon1)
+#EXTGRP:Musical
+http://200.115.96.61:9090/play/a07z/index.m3u8
+#EXTINF:0,BANDAMAX HD (Hon2)
+#EXTGRP:Musical
+http://45.68.35.218:4001/play/a00g/index.m3u8
+#EXTINF:0,Sin Limites (Col0)
+#EXTGRP:Musical
+http://181.78.23.26:45000/play/a028
+#EXTINF:0,Sin Limites (Per1)
+#EXTGRP:Musical
+http://177.53.155.236:8000/play/a041/index.m3u8
+#EXTINF:0,Exa TV (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a01v/index.m3u8
+#EXTINF:0,TELEHIT MUSICA MX (BZ1)
+#EXTGRP:Musical
+https://streamer1.nexgen.bz/TELEHIT/index.m3u8
+#EXTINF:0,TELEHIT MUSICA MX HD (Hon2)
+#EXTGRP:Musical
+http://45.68.35.218:4001/play/a00p/index.m3u8
+#EXTINF:0,TELEHIT MX (Gua1)
+#EXTGRP:Musical
+http://200.115.120.1:8000/play/ca048/index.m3u8
+#EXTINF:0,TELEHIT MX HD (Hon2)
+#EXTGRP:Musical
+http://45.68.35.218:4001/play/a00o/index.m3u8
+#EXTINF:0,MI M REGGAETON HD (Colx)
+#EXTGRP:Musical
+http://179.189.222.226:8000/play/ch53
+#EXTINF:0,MI M REGGAETON HD (Col0)
+#EXTGRP:Musical
+http://181.78.23.26:45000/play/a04f
+#EXTINF:0,MI M SALSA HD (Colx)
+#EXTGRP:Musical
+http://179.189.222.226:8000/play/ch55
+#EXTINF:0,MI M SALSA HD (Col0)
+#EXTGRP:Musical
+http://181.78.23.26:45000/play/a04h
+#EXTINF:0,RUMBA TV HD (Col0)
+#EXTGRP:Musical
+http://181.78.23.26:45000/play/a04k
+#EXTINF:0,FreeTV Hits (Vizio)
+#EXTGRP:Musical
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01024-olympusat-flashvizio-vizious/playlist.m3u8
+#EXTINF:0,FreeTV Hits (Xiaomi)
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01024-olympusat-flash-xiaomi/playlist.m3u8
+#EXTINF:0,Trace Latina
+#EXTGRP:Musical
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/trace-latina/encrypted.m3u8
+#EXTINF:0,Trace Latina (LG)mx
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/tracetvAA-trace-latina-lg-mx/playlist.m3u8
+#EXTINF:0,Trace Latina (TCL)
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-tracelatina-tcl/playlist.m3u8
+#EXTINF:0,Trace Latina (TCL)geo
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatina-tcl-ideo/playlist.m3u8
+#EXTINF:0,Trace Brazuca
+#EXTGRP:Musical
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/trace-brazuca/encrypted.m3u8
+#EXTINF:0,Trace Brazuca (LG)mx
+#EXTGRP:Musical
+https://trace-brazuca-lg-mx.amagi.tv/playlist.m3u8
+#EXTINF:0,Trace Brazuca alt (LG)mx
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/tracetvAA-trace-brazuca-lg-mx/playlist.m3u8
+#EXTINF:0,Trace Brazuca (TCL)
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-tracebrazuca-tcl/playlist.m3u8
+#EXTINF:0,Trace Urban
+#EXTGRP:Musical
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/trace-urban/encrypted.m3u8
+#EXTINF:0,Trace Urban (MX)
+#EXTGRP:Musical
+https://trace-urban-lg-mx.amagi.tv/playlist.m3u8
+#EXTINF:0,Trace Urban (TCL)
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-traceurban-tcl/playlist.m3u8
+#EXTINF:0,Trace Urban (TCL)geo
+#EXTGRP:Musical
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-traceurban-tcl-ideo/playlist.m3u8
+#EXTINF:0,VideoRola (Mx)
+#EXTGRP:Musical
+http://181.78.105.146:2000/play/a04c/index.m3u8
+#EXTINF:0,HTV (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a018/index.m3u8
+#EXTINF:0,HTV HD (BZ1)
+#EXTGRP:Musical
+https://streamer1.nexgen.bz/HTV/index.m3u8
+#EXTINF:0,VM Latino
+#EXTGRP:Musical
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
+#EXTINF:0,13 Festival
+#EXTGRP:Musical
+https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
+#EXTINF:0,Rumba 98.5 FM
+#EXTGRP:Musical
+https://ss5.domint.net:3038/rum_str/rumba985fm/playlist.m3u8
+#EXTINF:0,88 Stereo
+#EXTGRP:Musical
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+#EXTINF:0,Global TV
+#EXTGRP:Musical
+https://stmv.video.gmpro.top/global/global/playlist.m3u8
+#EXTINF:0,Now 70s (Samsung)
+#EXTGRP:Musical
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:0,Now 70s (TCL)
+#EXTGRP:Musical
+https://amg01076-lightning-amg01076c3-tcl-us-2445.playouts.now.amagi.tv/playlist/amg01076-lightning-now70s-tclus/playlist.m3u8
+#EXTINF:0,Now 80s (Samsung)
+#EXTGRP:Musical
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:0,Now 80s (TCL)
+#EXTGRP:Musical
+https://amg01076-lightning-amg01076c9-tcl-us-2480.playouts.now.amagi.tv/playlist/amg01076-lightning-now80s-tclus/playlist.m3u8
+#EXTINF:0,Now Rock (Samsung)
+#EXTGRP:Musical
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:0,Now Rock (TCL)
+#EXTGRP:Musical
+https://amg01076-lightning-amg01076c9-tcl-us-2480.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s-tclus/playlist.m3u8
+#EXTINF:0,Retro Music TV
+#EXTGRP:Musical
+https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:0,The Retro Channel
+#EXTGRP:Musical
+https://5fd5567570c0e.streamlock.net/theretrochannel/stream/playlist.m3u8
+#EXTINF:0,ON FM
+#EXTGRP:Musical
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+#EXTINF:0,Vevo 2K (Roku)
+#EXTGRP:Musical
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fd7bca3e0a4ee0007a38e8c/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
+#EXTINF:0,MI M POPULAR HD (Colx)
+#EXTGRP:Musical
+http://179.189.222.226:8000/play/ch56
+#EXTINF:0,MI M ROMANTICA HD (Colx)
+#EXTGRP:Musical
+http://179.189.222.226:8000/play/ch54
+#EXTINF:0,Concert Channel (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a02e/index.m3u8
+#EXTINF:0,MTV (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a02d/index.m3u8
+#EXTINF:0,MTV 00s (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a017/index.m3u8
+#EXTINF:0,MTV 80s (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a00i/index.m3u8
+#EXTINF:0,MTV 80s (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a091/index.m3u8
+#EXTINF:0,MTV Hits (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a00h/index.m3u8
+#EXTINF:0,MTV HD (Gua4)
+#EXTGRP:Musical
+http://45.186.106.207:8000/play/a00r/index.m3u8
+#EXTINF:0,Qwest Jazz (TCL)
+#EXTGRP:Musical
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00447-qwesttv-qwest-jazz-tcl-tcl/playlist.m3u8
+#EXTINF:0,A&E (1) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a01n/index.m3u8
+#EXTINF:0,A&E (1) (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a01m
+#EXTINF:0,A&E HD (1) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a07x/index.m3u8
+#EXTINF:0,AXN (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a00j/index.m3u8
+#EXTINF:0,AXN (2) (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a030
+#EXTINF:0,AXN HD (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a02p/index.m3u8
+#EXTINF:0,AXN HD (2) (BZ1)
+#EXTGRP:Entretenimiento
+https://streamer1.nexgen.bz/AXN/index.m3u8
+#EXTINF:0,City TV (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca075/index.m3u8
+#EXTINF:0,City TV (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a02v
+#EXTINF:0,Comedy Central (Mx)
+#EXTGRP:Entretenimiento
+http://181.78.105.146:2000/play/a04a/index.m3u8
+#EXTINF:0,Comedy Central HD (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca108/index.m3u8
+#EXTINF:0,Distrito Comedia (Ecua1)
+#EXTGRP:Entretenimiento
+http://170.244.209.135:8000/play/a07t/index.m3u8
+#EXTINF:0,Distrito Comedia HD (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a038/index.m3u8
+#EXTINF:0,E! Entertainment (2)(Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a01m/index.m3u8
+#EXTINF:0,E! Entertainment HD (2)(Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a07v/index.m3u8
+#EXTINF:0,El Gourmet (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a012/index.m3u8
+#EXTINF:0,FX (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a00y/index.m3u8
+#EXTINF:0,FX HD (2) (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca017/index.m3u8
+#EXTINF:0,FX HD (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a080/index.m3u8
+#EXTINF:0,FX HD (2) (BZ1)
+#EXTGRP:Entretenimiento
+https://streamer1.nexgen.bz/FX/index.m3u8
+#EXTINF:0,Hola! TV (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a06n/index.m3u8
+#EXTINF:0,Life Time (1) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a00f/index.m3u8
+#EXTINF:0,Life Time (2) HD (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a00e
+#EXTINF:0,Life Time (2) HD (BZ1)
+#EXTGRP:Entretenimiento
+https://streamer1.nexgen.bz/LIFETIME/index.m3u8
+#EXTINF:0,Mas Chic (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a06i/index.m3u8
+#EXTINF:0,Mas Chic (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca021/index.m3u8
+#EXTINF:0,Paramount (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a07h/index.m3u8
+#EXTINF:0,Paramount HD (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a073/index.m3u8
+#EXTINF:0,Sony Channel (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a01k/index.m3u8
+#EXTINF:0,Sony Channel (3) (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a02z
+#EXTINF:0,Sony Channel (3) (Chi1)
+#EXTGRP:Entretenimiento
+http://200.113.4.75:7210/play/a021/index.m3u8
+#EXTINF:0,Sony Channel HD (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a01z/index.m3u8
+#EXTINF:0,Star Channel (1) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a027/index.m3u8
+#EXTINF:0,Star Channel (2) (Chi1)
+#EXTGRP:Entretenimiento
+http://200.113.4.75:7210/play/a01l/index.m3u8
+#EXTINF:0,Star Channel HD (1) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a01x/index.m3u8
+#EXTINF:0,Star Channel HD (BZ1)
+#EXTGRP:Entretenimiento
+https://streamer1.nexgen.bz/STAR/index.m3u8
+#EXTINF:0,Star TVE HD (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a085/index.m3u8
+#EXTINF:0,Sun Channel (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a013/index.m3u8
+#EXTINF:0,SYFY Usa HD (L22)
+#EXTGRP:Entretenimiento
+http://212.102.60.231/SYFY/index.m3u8
+#EXTINF:0,USA Network (Col2)
+#EXTGRP:Entretenimiento
+http://181.205.130.194:4000/play/a06v
+#EXTINF:0,USA Network (Chi1)
+#EXTGRP:Entretenimiento
+http://200.113.4.75:7210/play/a02l/index.m3u8
+#EXTINF:0,USA Network (Per1)
+#EXTGRP:Entretenimiento
+http://177.53.155.236:8000/play/a02l/index.m3u8
+#EXTINF:0,USA Network HD (BZ1)
+#EXTGRP:Entretenimiento
+https://streamer1.nexgen.bz/SYFY/index.m3u8
+#EXTINF:0,TNT NOVELAS (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a00d/index.m3u8
+#EXTINF:0,TNT NOVELAS (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a090/index.m3u8
+#EXTINF:0,TLC (Mx)
+#EXTGRP:Entretenimiento
+http://181.78.105.146:2000/play/a03h/index.m3u8
+#EXTINF:0,TLC (Ven2)
+#EXTGRP:Entretenimiento
+http://200.59.188.3:8000/play/a07k
+#EXTINF:0,TLC (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a01o
+#EXTINF:0,TLC HD (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca058/index.m3u8
+#EXTINF:0,TLC HD (BZ1)
+#EXTGRP:Entretenimiento
+https://streamer1.nexgen.bz/TLC/index.m3u8
+#EXTINF:0,Hola! TV (Mx)
+#EXTGRP:Entretenimiento
+http://181.78.105.146:2000/play/a00n/index.m3u8
+#EXTINF:0,TRU TV (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a008/index.m3u8
+#EXTINF:0,TCM (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca022/index.m3u8
+#EXTINF:0,Warner (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a01l/index.m3u8
+#EXTINF:0,Warner (3) (Col0)
+#EXTGRP:Entretenimiento
+http://181.78.23.26:45000/play/a01e
+#EXTINF:0,Warner (4) (Ecua2)
+#EXTGRP:Entretenimiento
+http://45.71.37.194:8010/play/a0ki/index.m3u8
+#EXTINF:0,Warner HD (2) (Gua4)
+#EXTGRP:Entretenimiento
+http://45.186.106.207:8000/play/a08i/index.m3u8
+#EXTINF:0,Warner HD (2) (Gua1)
+#EXTGRP:Entretenimiento
+http://200.115.120.1:8000/play/ca047/index.m3u8
+#EXTINF:0,Warner HD (4) (Ecua2)
+#EXTGRP:Entretenimiento
+http://45.71.37.194:8010/play/a00b/index.m3u8
+#EXTINF:0,Warner HD (4) (Ecua2)
+#EXTGRP:Entretenimiento
+http://45.71.37.194:8010/play/a0lx/index.m3u8
+#EXTINF:0,AMC HD (2)(Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a07y/index.m3u8
+#EXTINF:0,Canal Claro (Col0)
+#EXTGRP:Pelis
+http://181.78.23.26:45000/play/a01x
+#EXTINF:0,Cinemax (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a03y/index.m3u8
+#EXTINF:0,CineMax (Ven2)
+#EXTGRP:Pelis
+http://200.59.188.3:8000/play/a03s
+#EXTINF:0,CineMax (BZ1)
+#EXTGRP:Pelis
+https://streamer1.nexgen.bz/CINEMAX/index.m3u8
+#EXTINF:0,Cinemax EAST Usa HD (L22)
+#EXTGRP:Pelis
+http://212.102.60.231/CINEMAX_EAST/index.m3u8
+#EXTINF:0,Cine Canal (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a02l/index.m3u8
+#EXTINF:0,Cine Canal (Col0)
+#EXTGRP:Pelis
+http://181.78.23.26:45000/play/a006
+#EXTINF:0,Cine Canal HD (Gua1)
+#EXTGRP:Pelis
+http://200.115.120.1:8000/play/ca032/index.m3u8
+#EXTINF:0,Cine Canal HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a020/index.m3u8
+#EXTINF:0,Cine Canal HD (BZ11)
+#EXTGRP:Pelis
+https://streamer1.nexgen.bz/CINECANAL/index.m3u8
+#EXTINF:0,Cine Latino (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a02i/index.m3u8
+#EXTINF:0,Cine Familiar  HD (Col0)
+#EXTGRP:Pelis
+http://181.78.23.26:45000/play/a03u
+#EXTINF:0,Cine Familiar HD (Col6)
+#EXTGRP:Pelis
+http://190.0.241.181:8000/play/CINEFAMILIAR/index.m3u8
+#EXTINF:0,Cine Hispano HD (Col0)
+#EXTGRP:Pelis
+http://181.78.23.26:45000/play/a03v
+#EXTINF:0,Cine Hispano HD (Col6)
+#EXTGRP:Pelis
+http://190.0.241.181:8000/play/CINEHISPANO/index.m3u8
+#EXTINF:0,Cine Premium HD (Col0)
+#EXTGRP:Pelis
+http://181.78.23.26:45000/play/a03x
+#EXTINF:0,Cine Premium HD (Col6)
+#EXTGRP:Pelis
+http://190.0.241.181:8000/play/CINEPREMIUM/index.m3u8
+#EXTINF:0,DHE (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a07g/index.m3u8
+#EXTINF:0,DHE HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a083/index.m3u8
+#EXTINF:0,DE PELICULA mx HD (Hon2)
+#EXTGRP:Pelis
+http://45.68.35.218:4001/play/a00e/index.m3u8
+#EXTINF:0,Golden (Ecua1)
+#EXTGRP:Pelis
+http://170.244.209.135:8000/play/a0e0/index.m3u8
+#EXTINF:0,Golden (Hon1)
+#EXTGRP:Pelis
+http://200.115.96.61:9090/play/a0bf/index.m3u8
+#EXTINF:0,Golden (Gua1)
+#EXTGRP:Pelis
+http://200.115.120.1:8000/play/ca024/index.m3u8
+#EXTINF:0,Golden (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a019/index.m3u8
+#EXTINF:0,Golden Edge (Hon2)
+#EXTGRP:Pelis
+http://45.68.35.218:4001/play/a00i/index.m3u8
+#EXTINF:0,Golden Edge (Colx)
+#EXTGRP:Pelis
+http://170.244.209.135:8000/play/a087/index.m3u8
+#EXTINF:0,Golden Edge (Colx)
+#EXTGRP:Pelis
+http://179.189.222.226:8000/play/ch47
+#EXTINF:0,Golden Edge HD (Gua1)
+#EXTGRP:Pelis
+http://200.115.120.1:8000/play/ca037/index.m3u8
+#EXTINF:0,Golden Premiere HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a06v/index.m3u8
+#EXTINF:0,Golden Premiere 2 HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a06w/index.m3u8
+#EXTINF:0,Golden Premiere 2 HD (Hon1)
+#EXTGRP:Pelis
+http://200.115.96.61:9090/play/a0ic/index.m3u8
+#EXTINF:0,MX Family HD (X1)
+#EXTGRP:Pelis
+https://marine2.miplay.cl/mxfamily/playlist.m3u8
+#EXTINF:0,MX Prime HD (X1)
+#EXTGRP:Pelis
+https://marine2.miplay.cl/mxprime/playlist.m3u8
+#EXTINF:0,MX Old HD (X1)
+#EXTGRP:Pelis
+https://marine2.miplay.cl/old/playlist.m3u8
+#EXTINF:0,Sony Movies (Ecua1)
+#EXTGRP:Pelis
+http://170.244.209.135:8000/play/a07i/index.m3u8
+#EXTINF:0,Sony Movies HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a082/index.m3u8
+#EXTINF:0,Space (2) (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a00b/index.m3u8
+#EXTINF:0,Space (3) (Chi1)
+#EXTGRP:Pelis
+http://200.113.4.75:7210/play/a023/index.m3u8
+#EXTINF:0,Space HD (2) (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a02q/index.m3u8
+#EXTINF:0,Studio Universal (2) (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a02k/index.m3u8
+#EXTINF:0,Studio Universal HD (2) (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a07t/index.m3u8
+#EXTINF:0,Studio Universal HD (2) (BZ1)
+#EXTGRP:Pelis
+https://streamer1.nexgen.bz/STUDIO_UNIVERSAL/index.m3u8
+#EXTINF:0,TNT O (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a00k/index.m3u8
+#EXTINF:0,TNT O HD (Per1)
+#EXTGRP:Pelis
+http://177.53.155.236:8000/play/a08t/index.m3u8
+#EXTINF:0,TNT Series (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a00c/index.m3u8
+#EXTINF:0,TNT Series HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a074/index.m3u8
+#EXTINF:0,TNT Series HD (Per1)
+#EXTGRP:Pelis
+http://177.53.155.236:8000/play/a099/index.m3u8
+#EXTINF:0,TNT Series HD (Ecua2)
+#EXTGRP:Pelis
+http://45.71.37.194:8010/play/a0m6/index.m3u8
+#EXTINF:0,TNT Series HD (Ecua2)
+#EXTGRP:Pelis
+http://45.71.37.194:8010/play/a0ma/index.m3u8
+#EXTINF:0,TNT Series HD (Ecua2)
+#EXTGRP:Pelis
+http://45.71.37.194:8010/play/a0d1/index.m3u8
+#EXTINF:0,Universal (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a02f/index.m3u8
+#EXTINF:0,Universal Cinema E HD (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a07a/index.m3u8
+#EXTINF:0,Multipremier (Gua4)
+#EXTGRP:Pelis
+http://45.186.106.207:8000/play/a02h/index.m3u8
+#EXTINF:0,MyTime movie network Mexico (720p)
+#EXTGRP:Pelis
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+#EXTINF:0,HBO (Col4)
+#EXTGRP:Pelis Premium
+http://190.60.37.154:45000/play/a056/index.m3u8
+#EXTINF:0,HBO (Chi1)
+#EXTGRP:Pelis Premium
+http://200.113.4.75:7210/play/a01z/index.m3u8
+#EXTINF:0,HBO (Chi1)
+#EXTGRP:Pelis Premium
+http://200.113.4.75:7210/play/a02b/index.m3u8
+#EXTINF:0,HBO (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a069/index.m3u8
+#EXTINF:0,HBO (Ecua1) HD
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a0cn/index.m3u8
+#EXTINF:0,HBO HD (Gua4)
+#EXTGRP:Pelis Premium
+http://45.186.106.207:8000/play/a07m/index.m3u8
+#EXTINF:0,HBO HD (Col2)
+#EXTGRP:Pelis Premium
+http://181.205.130.194:4000/play/a0ez
+#EXTINF:0,HBO HD (Col5)
+#EXTGRP:Pelis Premium
+http://181.78.74.69:8000/play/a05w/index.m3u8
+#EXTINF:0,HBO HD (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a0fs/index.m3u8
+#EXTINF:0,HBO HD (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a0ea/index.m3u8
+#EXTINF:0,HBO HD Usa (L22)
+#EXTGRP:Pelis Premium
+http://fl5.moveonjoy.com/HBO/index.m3u8
+#EXTINF:0,HBO HD Usa (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/HBO/index.m3u8
+#EXTINF:0,HBO Plus (Ecua1)
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a07r/index.m3u8
+#EXTINF:0,HBO Plus (Chi1)
+#EXTGRP:Pelis Premium
+http://200.113.4.75:7210/play/a00i/index.m3u8
+#EXTINF:0,HBO Plus (Col2)
+#EXTGRP:Pelis Premium
+http://181.205.130.194:4000/play/a0dp
+#EXTINF:0,HBO Plus (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a05w/index.m3u8
+#EXTINF:0,HBO Plus HD (Gua4)
+#EXTGRP:Pelis Premium
+http://45.186.106.207:8000/play/a07o/index.m3u8
+#EXTINF:0,HBO Plus HD (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO_PLUS/index.m3u8
+#EXTINF:0,HBO 2 (Col4)
+#EXTGRP:Pelis Premium
+http://190.60.37.154:45000/play/a052/index.m3u8
+#EXTINF:0,HBO 2 (Ecua1)
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a07s/index.m3u8
+#EXTINF:0,HBO 2 (Chi1)
+#EXTGRP:Pelis Premium
+http://200.113.4.75:7210/play/a00h/index.m3u8
+#EXTINF:0,HBO 2 (Col2)
+#EXTGRP:Pelis Premium
+http://181.205.130.194:4000/play/a0do
+#EXTINF:0,HBO 2 (Col5)
+#EXTGRP:Pelis Premium
+http://181.78.74.69:8000/play/a07a/index.m3u8
+#EXTINF:0,HBO 2 (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a063/index.m3u8
+#EXTINF:0,HBO 2 HD (Gua4)
+#EXTGRP:Pelis Premium
+http://45.186.106.207:8000/play/a07n/index.m3u8
+#EXTINF:0,HBO 2 HD (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO2/index.m3u8
+#EXTINF:0,HBO 2 HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/HBO_2/index.m3u8
+#EXTINF:0,HBO Family (Col4)
+#EXTGRP:Pelis Premium
+http://190.60.37.154:45000/play/a055/index.m3u8
+#EXTINF:0,HBO Family (Chi1)
+#EXTGRP:Pelis Premium
+http://45.5.117.182:8000/play/a0ec/index.m3u8
+#EXTINF:0,HBO Family (Chi1)
+#EXTGRP:Pelis Premium
+http://200.113.4.75:7210/play/a00k/index.m3u8
+#EXTINF:0,HBO Family (Col2)
+#EXTGRP:Pelis Premium
+http://181.205.130.194:4000/play/a0dr
+#EXTINF:0,HBO Family (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a0gy/index.m3u8
+#EXTINF:0,HBO Family HD (Gua4)
+#EXTGRP:Pelis Premium
+http://45.186.106.207:8000/play/a07p/index.m3u8
+#EXTINF:0,HBO Family HD (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO_FAMILY/index.m3u8
+#EXTINF:0,HBO Family HD Usa (L22)
+#EXTGRP:Pelis Premium
+http://fl5.moveonjoy.com/HBO_FAMILY/index.m3u8
+#EXTINF:0,HBO Family HD Usa (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/HBO_FAMILY/index.m3u8
+#EXTINF:0,HBO Xtreme (Col4)
+#EXTGRP:Pelis Premium
+http://190.60.37.154:45000/play/a054/index.m3u8
+#EXTINF:0,HBO Xtreme (Ecua1)
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a0f2/index.m3u8
+#EXTINF:0,HBO Xtreme HD (Ecua1)
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a0e8/index.m3u8
+#EXTINF:0,HBO Xtreme (Chi1)
+#EXTGRP:Pelis Premium
+http://200.113.4.75:7210/play/a00j/index.m3u8
+#EXTINF:0,HBO Xtreme (Col2)
+#EXTGRP:Pelis Premium
+http://181.205.130.194:4000/play/a0dq
+#EXTINF:0,HBO Xtreme (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a05x/index.m3u8
+#EXTINF:0,HBO Xtreme HD (Gua4)
+#EXTGRP:Pelis Premium
+http://45.186.106.207:8000/play/a07q/index.m3u8
+#EXTINF:0,HBO Xtreme HD (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO_XTREME/index.m3u8
+#EXTINF:0,HBO Mundi (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a0gv/index.m3u8
+#EXTINF:0,HBO Mundi (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO_MUNDI/index.m3u8
+#EXTINF:0,HBO POP HD (Per1)
+#EXTGRP:Pelis Premium
+http://177.53.155.236:8000/play/a0dz/index.m3u8
+#EXTINF:0,HBO POP HD (Ecua1)
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a0co/index.m3u8
+#EXTINF:0,HBO POP HD (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO_POP/index.m3u8
+#EXTINF:0,HBO Signature (Ecua1)
+#EXTGRP:Pelis Premium
+http://170.244.209.135:8000/play/a0es/index.m3u8
+#EXTINF:0,HBO Signature (BZ1)
+#EXTGRP:Pelis Premium
+https://streamer1.nexgen.bz/HBO_SIG/index.m3u8
+#EXTINF:0,ShowTime HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/SHOWTIME/index.m3u8
+#EXTINF:0,ShowTime 2 HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/SHOWTIME_2/index.m3u8
+#EXTINF:0,ShowTime Next HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/SHOWTIME_EXTREME/index.m3u8
+#EXTINF:0,ShowTime Extreme HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/SHOWTIME_NEXT/index.m3u8
+#EXTINF:0,StarZ HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/STARZ/index.m3u8
+#EXTINF:0,StarZ Comedy HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/STARZ_COMEDY/index.m3u8
+#EXTINF:0,StarZ Edge HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/STARZ_EDGE/index.m3u8
+#EXTINF:0,StarZ Encore HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/STARZ_ENCORE/index.m3u8
+#EXTINF:0,StarZ Encore Action HD USA (L22)
+#EXTGRP:Pelis Premium
+http://212.102.60.231/STARZ_ENCORE_ACTION/index.m3u8
+#EXTINF:0,Animal Planet (Gua1)
+#EXTGRP:ArtesCultura
+http://200.115.120.1:8000/play/ca055/index.m3u8
+#EXTINF:0,Animal Planet (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a01q/index.m3u8
+#EXTINF:0,Animal Planet HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a07u/index.m3u8
+#EXTINF:0,Animal Planet HD (Col6)
+#EXTGRP:ArtesCultura
+http://190.0.241.181:8000/play/a0d0/index.m3u8
+#EXTINF:0,Discovery Theater HD (Col1)
+#EXTGRP:ArtesCultura
+http://190.0.241.181:8000/play/a09k/index.m3u8
+#EXTINF:0,Discovery Theater HD (Col2)
+#EXTGRP:ArtesCultura
+http://181.205.130.194:4000/play/a0f3
+#EXTINF:0,Discovery Wolrd HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a076/index.m3u8
+#EXTINF:0,Discovery World HD (Col3)
+#EXTGRP:ArtesCultura
+http://190.109.176.90:8000/play/a0a6/index.m3u8
+#EXTINF:0,Discovery Channel (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a030/index.m3u8
+#EXTINF:0,Discovery Channel (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a01p/index.m3u8
+#EXTINF:0,Discovery Channel (Chi1)
+#EXTGRP:ArtesCultura
+http://200.113.4.75:7210/play/a00s/index.m3u8
+#EXTINF:0,Discovery Channel (Per1)
+#EXTGRP:ArtesCultura
+http://177.53.155.236:8000/play/a038/index.m3u8
+#EXTINF:0,Discovery Channel HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a075/index.m3u8
+#EXTINF:0,Discovery Channel HD (Col1)
+#EXTGRP:ArtesCultura
+http://190.0.241.181:8000/play/a0ax/index.m3u8
+#EXTINF:0,Discovery Channel HD (Per1)
+#EXTGRP:ArtesCultura
+http://177.53.155.236:8000/play/a0ef/index.m3u8
+#EXTINF:0,Discovery Home & Health (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a03j/index.m3u8
+#EXTINF:0,Discovery Home & Health (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a029/index.m3u8
+#EXTINF:0,Discovery Home & Health (Col9)
+#EXTGRP:ArtesCultura
+http://181.78.109.48:8000/play/a05e/index.m3u8
+#EXTINF:0,Discovery Home & Health (Per1)
+#EXTGRP:ArtesCultura
+http://177.53.155.236:8000/play/a03t/index.m3u8
+#EXTINF:0,Discovery ID (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a02a/index.m3u8
+#EXTINF:0,Discovery ID (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a03k/index.m3u8
+#EXTINF:0,Discovery ID (Per1)
+#EXTGRP:ArtesCultura
+http://177.53.155.236:8000/play/a03p/index.m3u8
+#EXTINF:0,Discovery ID HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a079/index.m3u8
+#EXTINF:0,Discovery Kids (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a024/index.m3u8
+#EXTINF:0,Discovery Kids (Per1)
+#EXTGRP:ArtesCultura
+http://177.53.155.236:8000/play/a02m/index.m3u8
+#EXTINF:0,Discovery Kids HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a06t/index.m3u8
+#EXTINF:0,Discovery Kids HD (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a07n/index.m3u8
+#EXTINF:0,Discovery Science (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a008/index.m3u8
+#EXTINF:0,Discovery Science (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a06m/index.m3u8
+#EXTINF:0,Discovery Turbo (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a028/index.m3u8
+#EXTINF:0,Discovery Turbo (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a03i/index.m3u8
+#EXTINF:0,Discovery Turbo (Per1)
+#EXTGRP:ArtesCultura
+http://177.53.155.236:8000/play/a051/index.m3u8
+#EXTINF:0,H History (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a01r/index.m3u8
+#EXTINF:0,H History HD (Hon1)
+#EXTGRP:ArtesCultura
+http://200.115.96.61:9090/play/a01t/index.m3u8
+#EXTINF:0,H History HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a00p/index.m3u8
+#EXTINF:0,H2 History (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a011/index.m3u8
+#EXTINF:0,Nat Geo (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a00e/index.m3u8
+#EXTINF:0,Nat Geo (Chi1)
+#EXTGRP:ArtesCultura
+http://200.113.4.75:7210/play/a01c/index.m3u8
+#EXTINF:0,Nat Geo (Col0)
+#EXTGRP:ArtesCultura
+http://181.78.23.26:45000/play/a004
+#EXTINF:0,Nat Geo HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a072/index.m3u8
+#EXTINF:0,Nat Geo HD (Col6)
+#EXTGRP:ArtesCultura
+http://190.0.241.181:8000/play/a0d3/index.m3u8
+#EXTINF:0,EURO Channel (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a010/index.m3u8
+#EXTINF:0,EURO Channel (Col9)
+#EXTGRP:ArtesCultura
+http://181.78.109.48:8000/play/a03j/index.m3u8
+#EXTINF:0,Europa HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a081/index.m3u8
+#EXTINF:0,Europa HD (Col9)
+#EXTGRP:ArtesCultura
+http://181.78.109.48:8000/play/a02o/index.m3u8
+#EXTINF:0,Film & Arts (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a07f/index.m3u8
+#EXTINF:0,Film & Arts (Col9)
+#EXTGRP:ArtesCultura
+http://181.78.109.48:8000/play/a011/index.m3u8
+#EXTINF:0,Film & Arts HD (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a07w/index.m3u8
+#EXTINF:0,Film & Arts HD (Col9)
+#EXTGRP:ArtesCultura
+http://181.78.109.48:8000/play/a02j/index.m3u8
+#EXTINF:0,CGTN Español
+#EXTGRP:ArtesCultura
+https://livees.cgtn.com/1000e/prog_index.m3u8
+#EXTINF:0,Food Network HD (Col1)
+#EXTGRP:ArtesCultura
+http://190.0.241.181:8000/play/a0ac/index.m3u8
+#EXTINF:0,Food Network HD (Col3)
+#EXTGRP:ArtesCultura
+http://190.109.176.90:8000/play/a0h2/index.m3u8
+#EXTINF:0,Food Network HD (Ecua2)
+#EXTGRP:ArtesCultura
+http://45.71.37.194:8010/play/a0ho/index.m3u8
+#EXTINF:0,Home Garden Latino (Gua4)
+#EXTGRP:ArtesCultura
+http://45.186.106.207:8000/play/a06l/index.m3u8
+#EXTINF:0,Home Garden Latino (Col9)
+#EXTGRP:ArtesCultura
+http://181.78.109.48:8000/play/a00h/index.m3u8
+#EXTINF:0,YES NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/YES_NETWORK/index.m3u8
+#EXTINF:0,YES NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/YES_NETWORK/index.m3u8
+#EXTINF:0,CBS SPORTS NETWORK HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8
+#EXTINF:0,CBS SPORTS NETWORK HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/CBS_SPORTS_NETWORK/index.m3u8
+#EXTINF:0,TUDN (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca039/index.m3u8
+#EXTINF:0,TUDN HD (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a099/index.m3u8
+#EXTINF:0,TUDN HD-1 (Hon3)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a01u/index.m3u8
+#EXTINF:0,TUDN HD-2 (Hon3)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a018/index.m3u8
+#EXTINF:0,TUDN HD-3 (Hon3)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a00u/index.m3u8
+#EXTINF:0,TUDN USA HD (Hon3)
+#EXTGRP:Deportes
+http://190.92.10.66:4000/play/a002/index.m3u8
+#EXTINF:0,TUDN USA HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a00x/index.m3u8
+#EXTINF:0,VIX PREMIUM LA LIGA HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a019/index.m3u8
+#EXTINF:0,VIX PREMIUM LA LIGA HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a01s/index.m3u8
+#EXTINF:0,ADRENALINA SPORTS NETWORK (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a00c/index.m3u8
+#EXTINF:0,Sky Sports LA LIGA HD (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca124/index.m3u8
+#EXTINF:0,Sky Sports LA LIGA HD (Hon3)
+#EXTGRP:Deportes
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:0,Sky Sports LA LIGA HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a00b/index.m3u8
+#EXTINF:0,Sky Sports BUNDESLIGA HD (Hon3)
+#EXTGRP:Deportes
+http://190.92.10.66:4000/play/a006/index.m3u8
+#EXTINF:0,ESPN Deportes HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a015/index.m3u8
+#EXTINF:0,ESPN Deportes HD (Hon3)
+#EXTGRP:Deportes
+http://190.92.10.66:4000/play/a003/index.m3u8
+#EXTINF:0,ESPN (2) (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a034/index.m3u8
+#EXTINF:0,ESPN (2) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a093/index.m3u8
+#EXTINF:0,ESPN (2) (Gua2)
+#EXTGRP:Deportes
+http://181.78.105.146:6060/play/a036/index.m3u8
+#EXTINF:0,ESPN Sur (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a01i
+#EXTINF:0,ESPN Sur (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a02p
+#EXTINF:0,ESPN HD (2) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08w/index.m3u8
+#EXTINF:0,ESPN Sur HD (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a016
+#EXTINF:0,ESPN Sur HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a00g/index.m3u8
+#EXTINF:0,ESPN Sur HD (Ven1)
+#EXTGRP:Deportes
+http://190.60.38.114:1010/play/a096/index.m3u8
+#EXTINF:0,ESPN Sur HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0ee/index.m3u8
+#EXTINF:0,ESPN 2 (2) (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a035/index.m3u8
+#EXTINF:0,ESPN 2 (2) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08r/index.m3u8
+#EXTINF:0,ESPN 2 Sur (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a03d/index.m3u8
+#EXTINF:0,ESPN 2 Sur (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a07i/index.m3u8
+#EXTINF:0,ESPN 2 Sur (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a00m
+#EXTINF:0,ESPN 2 Sur (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a01h
+#EXTINF:0,ESPN 2 HD (2) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08x/index.m3u8
+#EXTINF:0,ESPN 2 Sur HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a0bh/index.m3u8
+#EXTINF:0,ESPN 2 Sur HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a09a/index.m3u8
+#EXTINF:0,ESPN 2 Sur HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0gu/index.m3u8
+#EXTINF:0,ESPN 2 HD USA (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/ESPN_2/index.m3u8
+#EXTINF:0,ESPN 2 HD USA (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/ESPN_2/index.m3u8
+#EXTINF:0,ESPN U HD USA (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/ESPN_U/index.m3u8
+#EXTINF:0,ESPN U HD USA (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/ESPN_U/index.m3u8
+#EXTINF:0,ESPN NEWS HD USA (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/ESPN_NEWS/index.m3u8
+#EXTINF:0,ESPN NEWS HD USA (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/ESPN_NEWS/index.m3u8
+#EXTINF:0,ESPN 3 (1) (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a0fj/index.m3u8
+#EXTINF:0,ESPN 3 (1) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08s/index.m3u8
+#EXTINF:0,ESPN 3 Sur (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a037
+#EXTINF:0,ESPN 3 Sur (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a052/index.m3u8
+#EXTINF:0,ESPN 3 HD (1) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08y/index.m3u8
+#EXTINF:0,ESPN 3 Sur HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a0c1/index.m3u8
+#EXTINF:0,ESPN 3 Sur HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a02e/index.m3u8
+#EXTINF:0,ESPN 3 Sur HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a08u/index.m3u8
+#EXTINF:0,ESPN 3 Sur HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0b2/index.m3u8
+#EXTINF:0,ESPN 4 (1) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08t/index.m3u8
+#EXTINF:0,ESPN 4 HD (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a0hw/index.m3u8
+#EXTINF:0,ESPN 4 HD (1) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08v/index.m3u8
+#EXTINF:0,ESPN 4 Sur HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0fq/index.m3u8
+#EXTINF:0,ESPN 4 Sur HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a0b8/index.m3u8
+#EXTINF:0,ESPN 4 Sur HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a08t/index.m3u8
+#EXTINF:0,ESPN 4 Sur HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a0da/index.m3u8
+#EXTINF:0,ESPN 5 (1) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08p/index.m3u8
+#EXTINF:0,ESPN 5 (1) (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca119/index.m3u8
+#EXTINF:0,ESPN 5 Sur (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a025
+#EXTINF:0,ESPN 5 Sur (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0bg/index.m3u8
+#EXTINF:0,ESPN 5 HD (1) (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a0he/index.m3u8
+#EXTINF:0,ESPN 5 HD (1) (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08q/index.m3u8
+#EXTINF:0,ESPN 5 Sur HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a0bv/index.m3u8
+#EXTINF:0,ESPN 5 Sur HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a0dq/index.m3u8
+#EXTINF:0,ESPN 6 (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a01i/index.m3u8
+#EXTINF:0,ESPN 6 (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08u/index.m3u8
+#EXTINF:0,ESPN 6 (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca119/index.m3u8
+#EXTINF:0,ESPN 6 (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a03m/index.m3u8
+#EXTINF:0,ESPN 6 HD (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a08z/index.m3u8
+#EXTINF:0,ESPN 6 HD (Gua2)
+#EXTGRP:Deportes
+http://181.78.105.146:6060/play/a05n/index.m3u8
+#EXTINF:0,ESPN 6 HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a02f/index.m3u8
+#EXTINF:0,ESPN 6 HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a00p/index.m3u8
+#EXTINF:0,ESPN 6 HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0fa/index.m3u8
+#EXTINF:0,ESPN 6 HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0er/index.m3u8
+#EXTINF:0,Espn 7 (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a061/index.m3u8
+#EXTINF:0,Espn 7 HD (Col1)
+#EXTGRP:Deportes
+http://190.0.241.181:8000/play/a0bw/index.m3u8
+#EXTINF:0,Espn 7 HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a0gu/index.m3u8
+#EXTINF:0,Espn 7 HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0g2/index.m3u8
+#EXTINF:0,ESPN Premium HD (Col3)
+#EXTGRP:Deportes
+http://190.109.176.90:8000/play/a0dw/index.m3u8
+#EXTINF:0,ESPN Premium HD (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0es/index.m3u8
+#EXTINF:0,Fox Sports Premium HD (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a09f/index.m3u8
+#EXTINF:0,Fox Sports MX HD (Hon1)
+#EXTGRP:Deportes
+http://200.115.96.61:9090/play/a0fv/index.m3u8
+#EXTINF:0,Fox Sports MX HD (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca041/index.m3u8
+#EXTINF:0,Fox Sports MX HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a021/index.m3u8
+#EXTINF:0,Fox sports 2 (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a01p/index.m3u8
+#EXTINF:0,Claro Sports 1 (Col2)
+#EXTGRP:Deportes
+http://181.205.130.194:4000/play/a06o
+#EXTINF:0,Claro Sports 1 (Col2)
+#EXTGRP:Deportes
+http://181.205.130.194:4000/play/a06o
+#EXTINF:0,Claro Sports 1 HD (Gua4)
+#EXTGRP:Deportes
+http://45.186.106.207:8000/play/a07i/index.m3u8
+#EXTINF:0,Claro Sports 1 HD (Col9)
+#EXTGRP:Deportes
+http://181.78.109.48:8000/play/a014/index.m3u8
+#EXTINF:0,Claro Sports 3 HD (Col9)
+#EXTGRP:Deportes
+http://181.78.109.48:8000/play/a06u/index.m3u8
+#EXTINF:0,beIN Sports XTRA Ñ HD (X1)
+#EXTGRP:Deportes
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bein-sports-xtra-en-espanol/playlist.m3u8
+#EXTINF:0,BEIN SPORTS USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/BEIN_SPORTS/index.m3u8
+#EXTINF:0,BEIN SPORTS USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/BEIN_SPORTS/index.m3u8
+#EXTINF:0,EuroSport 2 (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca042/index.m3u8
+#EXTINF:0,TNT Sports Premium HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a030/index.m3u8
+#EXTINF:0,Movistar + La Liga HD (Gua1)
+#EXTGRP:Deportes
+http://200.115.120.1:8000/play/ca040/index.m3u8
+#EXTINF:0,Movistar Deportes (Per1)
+#EXTGRP:Deportes
+http://177.53.155.236:8000/play/a0gm/index.m3u8
+#EXTINF:0,Movistar Deportes (Ecua2)
+#EXTGRP:Deportes
+http://45.71.37.194:8010/play/a08c/index.m3u8
+#EXTINF:0,TyC Sports (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a04m
+#EXTINF:0,Tigo Sports + (Gua3)
+#EXTGRP:Deportes
+http://181.78.105.146:8800/play/a07w
+#EXTINF:0,Tigo Sports HD (Hon3)
+#EXTGRP:Deportes
+http://190.92.10.66:4000/play/a00b/index.m3u8
+#EXTINF:0,Tigo Sports HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a01t/index.m3u8
+#EXTINF:0,Tigo Sports + HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a01b/index.m3u8
+#EXTINF:0,Tigo Sports + HD (Hon2)
+#EXTGRP:Deportes
+http://45.68.35.218:4001/play/a01r/index.m3u8
+#EXTINF:0,DEPORTES TVC 1 (Hon3)
+#EXTGRP:Deportes
+http://190.92.10.66:4000/play/a008/index.m3u8
+#EXTINF:0,Win Sports + HD (Col0)
+#EXTGRP:Deportes
+http://181.78.23.26:45000/play/a03d
+#EXTINF:0,UFC USA HD (L22)
+#EXTGRP:Deportes
+http://fl1.moveonjoy.com/UFC/index.m3u8
+#EXTINF:0,UFC USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/UFC/index.m3u8
+#EXTINF:0,WWE USA HD (L22)
+#EXTGRP:Deportes
+http://fl3.moveonjoy.com/WWE/index.m3u8
+#EXTINF:0,WWE USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/WWE/index.m3u8
+#EXTINF:0,MLB NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/MLB_NETWORK/index.m3u8
+#EXTINF:0,MLB NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/MLB_NETWORK/index.m3u8
+#EXTINF:0,NFL NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/NFL_NETWORK/index.m3u8
+#EXTINF:0,NFL NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/NFL_NETWORK/index.m3u8
+#EXTINF:0,NHL NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/NHL_NETWORK/index.m3u8
+#EXTINF:0,NHL NETWORK USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/NHL_NETWORK/index.m3u8
+#EXTINF:0,TENNIS CHANNEL USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/TENNIS_CHANNEL/index.m3u8
+#EXTINF:0,TENNIS CHANNEL USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/TENNIS_CHANNEL/index.m3u8
+#EXTINF:0,VICE SPORTS USA HD (L22)
+#EXTGRP:Deportes
+http://fl2.moveonjoy.com/VICELAND/index.m3u8
+#EXTINF:0,STADIUM USA HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/STADIUM/index.m3u8
+#EXTINF:0,STADIUM USA HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/STADIUM/index.m3u8
+#EXTINF:0,TSN 1 HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/TSN_1/index.m3u8
+#EXTINF:0,TSN 1 HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/TSN_1/index.m3u8
+#EXTINF:0,TSN 2 HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/TSN_2/index.m3u8
+#EXTINF:0,TSN 2 HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/TSN_2/index.m3u8
+#EXTINF:0,TSN 3 HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/TSN_3/index.m3u8
+#EXTINF:0,TSN 3 HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/TSN_3/index.m3u8
+#EXTINF:0,TSN 4 HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/TSN_4/index.m3u8
+#EXTINF:0,TSN 4 HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/TSN_4/index.m3u8
+#EXTINF:0,TSN 5 HD (L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/TSN_5/index.m3u8
+#EXTINF:0,TSN 5 HD (L22)
+#EXTGRP:Deportes
+http://212.102.60.231/TSN_5/index.m3u8
+#EXTINF:0,MOTOR TREND HD(L22)
+#EXTGRP:Deportes
+http://fl5.moveonjoy.com/MOTOR_TREND/index.m3u8
+#EXTINF:0,MOTOR TREND HD(L22)
+#EXTGRP:Deportes
+http://212.102.60.231/MOTOR_TREND/index.m3u8
+#EXTINF:0,Golf Channel (Gua3)
+#EXTGRP:Deportes
+http://181.78.105.146:8800/play/a00j
+#EXTINF:0,Golf Channel HD (Gua3)
+#EXTGRP:Deportes
+http://181.78.105.146:8800/play/a050
+#EXTINF:0,FS1 USA HD (L22)
+#EXTGRP:Verch
+http://fl2.moveonjoy.com/FOX_Sports_1/index.m3u8
+#EXTINF:0,FS1 USA HD (Hon3)
+#EXTGRP:Verch
+http://190.92.10.66:4000/play/a0h7/index.m3u8
+#EXTINF:0,NICK (Gua3)
+#EXTGRP:Infantil
+http://181.78.105.146:8800/play/a06k
+#EXTINF:0,NICK JR (Gua3)
+#EXTGRP:Infantil
+http://181.78.105.146:8800/play/a03t
+#EXTINF:0,NICK SIM HD (Gua3)
+#EXTGRP:Infantil
+http://181.78.105.146:8800/play/a05y
+#EXTINF:0,Cartoon NT (Gua1)
+#EXTGRP:Infantil
+http://200.115.120.1:8000/play/ca002/index.m3u8
+#EXTINF:0,Cartoon NT (Col9)
+#EXTGRP:Infantil
+http://181.78.109.48:8000/play/a01m/index.m3u8
+#EXTINF:0,Cartoon NT HD (Gua4)
+#EXTGRP:Infantil
+http://45.186.106.207:8000/play/a07l/index.m3u8
+#EXTINF:0,Cartoon NT HD (Col9)
+#EXTGRP:Infantil
+http://181.78.109.48:8000/play/a016/index.m3u8
+#EXTINF:0,Dream Works es HD (Gua1)
+#EXTGRP:Infantil
+http://200.115.120.1:8000/play/ca005/index.m3u8
+#EXTINF:0,Dream Works mx HD (Hon2)
+#EXTGRP:Infantil
+http://45.68.35.218:4001/play/a01g/index.m3u8
+#EXTINF:0,DISNEY (Gua4)
+#EXTGRP:Infantil
+http://45.186.106.207:8000/play/a026/index.m3u8
+#EXTINF:0,DISNEY JR (Gua4)
+#EXTGRP:Infantil
+http://45.186.106.207:8000/play/a006/index.m3u8
+#EXTINF:0,Cartoonito (Gua4)
+#EXTGRP:Infantil
+http://45.186.106.207:8000/play/a005/index.m3u8
+#EXTINF:0,Cartoonito (Col9)
+#EXTGRP:Infantil
+http://181.78.109.48:8000/play/a01o/index.m3u8
+#EXTINF:0,Teen Nick HD (Gua4)
+#EXTGRP:Infantil
+http://45.186.106.207:8000/play/a07s/index.m3u8
+#EXTINF:0,Baby First (Gua4)
+#EXTGRP:Infantil
+http://45.186.106.207:8000/play/a00x/index.m3u8
+#EXTINF:0,Sonyone Compentencias (Xiaomi)
+#EXTGRP:ESP
+https://spt-sonyonecompetencias-1-mx.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Compentencias (Roku)
+#EXTGRP:ESP
+https://spt-competencias-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Compentencias (Vizio)
+#EXTGRP:ESP
+https://spt-competencias-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Compentencias (TCL)
+#EXTGRP:ESP
+https://spt-sonyonecompetencias-1-mx.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Compentencias US (TCL)
+#EXTGRP:ESP
+https://spt-competencias-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Comedias (Roku)
+#EXTGRP:ESP
+https://spt-comedias-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Comedias (Vizio)
+#EXTGRP:ESP
+https://spt-comedias-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Comedias (TCL)
+#EXTGRP:ESP
+https://spt-comedias-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Novelas (Roku)
+#EXTGRP:ESP
+https://spt-novelas-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Novelas (Vizio)
+#EXTGRP:ESP
+https://spt-novelas-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Novelas (TCL)
+#EXTGRP:ESP
+https://spt-sonyonenovelas-1-mx.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Novelas US (TCL)
+#EXTGRP:ESP
+https://spt-novelas-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Sharktank (Xiaomi)
+#EXTGRP:ESP
+https://spt-sonyonesharktank-1-mx.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Sonyone Sharktank (TCL)
+#EXTGRP:ESP
+https://spt-sonyonesharktank-1-mx.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,AMC en Español (Vizio)
+#EXTGRP:ESP
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:0,FreeTV Drama (Roku)
+#EXTGRP:ESP
+https://live435.delivery.roku.com/4e0a3d3a-de67-4b64-8954-33ea2b9355b4/t2-origin/out/v1/live.m3u8
+#EXTINF:0,FreeTV Drama (Vizio)
+#EXTGRP:ESP
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01024-olympusat-cinerealvizio-vizious/playlist.m3u8
+#EXTINF:0,FreeTV Sureño (Roku)
+#EXTGRP:ESP
+https://live335.delivery.roku.com/28e505f3-4875-472e-9586-946b89508cf2/t2-origin/out/v1/live.m3u8
+#EXTINF:0,FreeTV Estelar (AR) (LG)
+#EXTGRP:ESP
+https://amg01024-olympusat-amg01024c9-lg-ar-1668.playouts.now.amagi.tv/playlist/amg01024-olympusatfast-tucine-lgar/playlist.m3u8
+#EXTINF:0,FreeTV Estelar (CO) (LG)
+#EXTGRP:ESP
+https://amg01024-olympusat-amg01024c5-lg-co-1142.playouts.now.amagi.tv/playlist/amg01024-olympusatfast-tucine-lgco/playlist.m3u8
+#EXTINF:0,FreeTV Estelar (PE) (LG)
+#EXTGRP:ESP
+https://amg01024-olympusat-amg01024c5-lg-pe-1143.playouts.now.amagi.tv/playlist/amg01024-olympusatfast-tucine-lgpe/playlist.m3u8
+#EXTINF:0,Canela Telenovelas (MX) (LG)
+#EXTGRP:ESP
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00658-canelamediainc-canelatelenovelas-lgmx/playlist.m3u8
+#EXTINF:0,Canela Cinema (MX) (LG)
+#EXTGRP:ESP
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00658-canelamediainc-canelacinema-lgmx/playlist.m3u8
+#EXTINF:0,MyTime movie Network (Xiaomi)
+#EXTGRP:ESP
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimees-xiaomi/playlist.m3u8
+#EXTINF:0,Euronews Espanol alt (Roku)
+#EXTGRP:ESP
+https://euronews-euronews-spanish-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:0,Euronews Spanish (Xiaomi)
+#EXTGRP:ESP
+https://euronews-euronews-spanish-2-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Comedy Movies (Xiaomi)
+#EXTGRP:ESP
+https://rakuten-comedymovies-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Comedy Movies (LG)
+#EXTGRP:ESP
+https://rakuten-comedymovies-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Series Crime (Xiaomi)
+#EXTGRP:ESP
+https://rakuten-seriescrime-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Series Crime (LG)
+#EXTGRP:ESP
+https://rakuten-seriescrime-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Estilo Y Vida (Xiaomi)
+#EXTGRP:ESP
+https://rakuten-estilo-y-vida-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Estilo Y Vida (LG)
+#EXTGRP:ESP
+https://rakuten-estilo-y-vida-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Action Movies (LG)
+#EXTGRP:ESP
+https://rakuten-actionmovies-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Explore (ES)
+#EXTGRP:unsorted
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01402-alchimiemedia-explorees-xiaomi/playlist.m3u8
+#EXTINF:0,Rakuten Family (ES)
+#EXTGRP:unsorted
+https://rakuten-family-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Family (ES)
+#EXTGRP:unsorted
+https://rakuten-family-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Guardian (ES)
+#EXTGRP:unsorted
+https://rakuten-guardian-1-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Guardian (ES)
+#EXTGRP:unsorted
+https://rakuten-guardian-1-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Romance (ES)
+#EXTGRP:unsorted
+https://rakuten-romance-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Romance (ES)
+#EXTGRP:unsorted
+https://rakuten-romance-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Top Free (ES)
+#EXTGRP:unsorted
+https://rakuten-topfree-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Top Free (ES)
+#EXTGRP:unsorted
+https://rakuten-topfree-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Thriller (ES)
+#EXTGRP:unsorted
+https://rakuten-thriller-1-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Thriller (ES)
+#EXTGRP:unsorted
+https://rakuten-thriller-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten TV Shows (ES)
+#EXTGRP:unsorted
+https://rakuten-tvshows-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten TV Shows (ES)
+#EXTGRP:unsorted
+https://rakuten-tvshows-2-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Viki (MX)
+#EXTGRP:unsorted
+https://newidco-rakutenviki-3-mx.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Rakuten Viki (ES)
+#EXTGRP:unsorted
+https://newidco-rakutenviki-3-es.lg.wurl.tv/playlist.m3u8
+#EXTINF:0,Hola (ES)
+#EXTGRP:unsorted
+https://rakuten-hola-2-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Cine Espanol (ES)
+#EXTGRP:unsorted
+https://rakuten-cine-espanol-1-es.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,123 Go! (ES)
+#EXTGRP:unsorted
+https://amg02051-soulpublishing-amg02051c9-xiaomi-international-385.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123gospanish-xiaomiinternational/playlist.m3u8
+#EXTINF:0,Flo Cine
+#EXTGRP:unsorted
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01768-flou-flou-xiaomi/playlist.m3u8
+#EXTINF:0,RCN Mas (USA)
+#EXTGRP:unsorted
+https://rcntv-rcnmas-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,RCN Xtra (USA)
+#EXTGRP:unsorted
+https://latv-rcn-xtra-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Lacasadeljaripeo (USA)
+#EXTGRP:unsorted
+https://mexicanal-lacasadeljaripeo-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,Pelimex (USA)
+#EXTGRP:unsorted
+https://telecine-pelimex-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:0,ION (Vizio)
+#EXTGRP:ENG
+https://scripps-ion-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:0,OAN Plus -TCL
+#EXTGRP:ENG
+https://oan-plus-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,One America News -TCL (Geo)
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amgx0019-amagicontentplu-oneamericanews-tcl-ideo/playlist.m3u8
+#EXTINF:0,Scripps News -TCL
+#EXTGRP:ENG
+https://scripps-newsy-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Scripps News alt -TCL
+#EXTGRP:ENG
+https://scripps-newsy-2-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Cheddar -TCL
+#EXTGRP:ENG
+https://cheddar-cheddar-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Africa News English -TCL
+#EXTGRP:ENG
+https://euronews-africanews-english-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Euronews World -TCL
+#EXTGRP:ENG
+https://euronews-euronews-world-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Bloomberg TV -TCL
+#EXTGRP:ENG
+https://bloomberg-bloombergtv-3-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Bloomberg Originals -TCL
+#EXTGRP:ENG
+https://bloomberg-quicktake-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Newsmax 2 -TCL
+#EXTGRP:ENG
+https://newsmax-newsmaxtv-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Newsmax 2 US alt -TCL
+#EXTGRP:ENG
+https://newsmax-newsmaxtv-2-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Newsmax 2 .CA -TCL
+#EXTGRP:ENG
+https://newsmax-newsmaxtv-2-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Real Americas Voice -TCL
+#EXTGRP:ENG
+https://p1media-realamericasvoice-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Weather Nation -TCL
+#EXTGRP:ENG
+https://weathernation-weathernation-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,GB News -TCL
+#EXTGRP:ENG
+https://amg01076-lightning-amg01076c9-tcl-us-2480.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-tclus/playlist.m3u8
+#EXTINF:0,Newsworld -TCL
+#EXTGRP:ENG
+https://amg01076-lightning-amg01076c3-tcl-us-2445.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-tclus/playlist.m3u8
+#EXTINF:0,Leadstory -TCL
+#EXTGRP:ENG
+https://amg02703-leadstory-amg02703c5-tcl-us-1960.playouts.now.amagi.tv/playlist/amg02703-leadstoryfast-leadstorymega-tclus/playlist.m3u8
+#EXTINF:0,Newsnet -TCL (Geo)
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amgx0019-amagicontentplu-newsnet-tcl-ideo/playlist.m3u8
+#EXTINF:0,ROI -TCL
+#EXTGRP:ENG
+https://rise-financial-roi-tv-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,ROI .CA -TCL
+#EXTGRP:ENG
+https://rise-financial-roi-tv-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,ION -TCL
+#EXTGRP:ENG
+https://scripps-ion-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,ION alt -TCL
+#EXTGRP:ENG
+https://scripps-ion-2-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,ION Plus -TCL
+#EXTGRP:ENG
+https://ion-ion-plus-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,ION Mystery -TCL
+#EXTGRP:ENG
+https://scripps-ionmystery-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,ION Mystery alt -TCL
+#EXTGRP:ENG
+https://scripps-ionmystery-2-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Bounce XL -TCL
+#EXTGRP:ENG
+https://scripps-bouncexl-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Bounce XL alt -TCL
+#EXTGRP:ENG
+https://scripps-bouncexl-2-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Grit Xtra -TCL
+#EXTGRP:ENG
+https://scripps-gritxtra-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Grit Xtra alt -TCL
+#EXTGRP:ENG
+https://scripps-gritxtra-2-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Craction TV -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-cractionstv-tcl/playlist.m3u8
+#EXTINF:0,Emergency -TCL
+#EXTGRP:ENG
+https://rightsboosterltd-emergency-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Emergency .CA -TCL
+#EXTGRP:ENG
+https://rightsboosterltd-emergency-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Conflict -TCL
+#EXTGRP:ENG
+https://rightsboosterltd-conflict-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Conflict .CA -TCL
+#EXTGRP:ENG
+https://rightsboosterltd-conflict-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Strongman Champions League -TCL
+#EXTGRP:ENG
+https://rightsboosterltd-scl-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Lovenature Spanish -TCL (Geo)
+#EXTGRP:ENG
+https://amg01515-blueskyeus-amg01515c1-tclideo-northamerica-496.playouts.now.amagi.tv/playlist/amg01515-blueskyeentertainment-lovenaturespanish-tclideonorthamerica/playlist.m3u8
+#EXTINF:0,Davinci -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00406-tinizinelimited-davincius-tcl/playlist.m3u8
+#EXTINF:0,Crackle -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00540-crackleplusllc-crackle-tcl/playlist.m3u8
+#EXTINF:0,Crackle -TCL (Geo)
+#EXTGRP:ENG
+https://amg00540-crackleplus-amg00540c1-tclideo-northamerica-879.playouts.now.amagi.tv/playlist/amg00540-crackleplusfast-crackle-tclideonorthamerica/playlist.m3u8
+#EXTINF:0,Filmzie -TCL
+#EXTGRP:ENG
+https://filmzie-filmzie-3-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Gravitas Movies -TCL
+#EXTGRP:ENG
+https://gravitas-movies-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Mytime Movie Network -TCL
+#EXTGRP:ENG
+https://mytime-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,Soul Cinema -TCL (Geo)
+#EXTGRP:ENG
+https://amg01785-soulofthesouthfast-amg01785c1-tclideo-northamerica-692.playouts.now.amagi.tv/playlist/amg01785-soulofthesouth-soulcinema-tclideonorthamerica/playlist.m3u8
+#EXTINF:0,Maverick Black Cinema -TCL
+#EXTGRP:ENG
+https://maverick-maverick-black-cinema-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Maverick Black Cinema .CA -TCL
+#EXTGRP:ENG
+https://maverick-maverick-black-cinema-2-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Beyond Paranormal -TCL
+#EXTGRP:ENG
+https://videoelephantlimited-beyondparanormal-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Beyond Paranormal .CA -TCL
+#EXTGRP:ENG
+https://videoelephantlimited-beyondparanormal-1-ca.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Travel Escapes -TCL
+#EXTGRP:ENG
+https://videoelephantlimited-travelescapes-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Travel Escapes .CA -TCL
+#EXTGRP:ENG
+https://videoelephantlimited-travelescapes-1-ca.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Air and Space -TCL
+#EXTGRP:ENG
+https://wingspan-airandspace-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Air and Space .CA -TCL
+#EXTGRP:ENG
+https://wingspan-airandspace-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Action -TCL
+#EXTGRP:ENG
+https://bec-action-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Trailers from Hell -TCL
+#EXTGRP:ENG
+https://bec-trailersfromhell-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Watch Mojo -TCL
+#EXTGRP:ENG
+https://watchmojo-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Watch Mojo .CA -TCL
+#EXTGRP:ENG
+https://watchmojo-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Bloody Disgusting -TCL
+#EXTGRP:ENG
+https://bloodydisgusting-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,Young Hollywood -TCL
+#EXTGRP:ENG
+https://younghollywood-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,Made in Hollywood -TCL
+#EXTGRP:ENG
+https://connection3-ent-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Made in Hollywood .CA -TCL
+#EXTGRP:ENG
+https://connection3-ent-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Cinelife -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00308-magnoliapicture-cinelife-tcl/playlist.m3u8
+#EXTINF:0,Popcorn Flix -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00540-crackleplusllc-popcornflix-tcl/playlist.m3u8
+#EXTINF:0,The Grid -TCL
+#EXTGRP:ENG
+https://bec-thegrid-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Real Nosey -TCL
+#EXTGRP:ENG
+https://nosey-realnosey-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Real Nosey alt -TCL
+#EXTGRP:ENG
+https://nosey-realnosey-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Dont tell the Bride -TCL
+#EXTGRP:ENG
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-dttb-tcl/playlist.m3u8
+#EXTINF:0,Shades of Black -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00375-fusemedia-fusebeat-tcl/playlist.m3u8
+#EXTINF:0,Mansa Mix -TCL
+#EXTGRP:ENG
+https://mansa-mansamix-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Backstage -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00375-fusemedia-fusebackstage-tcl/playlist.m3u8
+#EXTINF:0,Trace Sports Stars -TCL
+#EXTGRP:ENG
+https://trace-sportstars-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,Real Crime -TCL
+#EXTGRP:ENG
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realcrime-tcl/playlist.m3u8
+#EXTINF:0,Crime and Punishment -TCL
+#EXTGRP:ENG
+https://rightsboosterltd-crime-and-punishment-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Witz -TCL
+#EXTGRP:ENG
+https://bec-witz-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Real Stories -TCL
+#EXTGRP:ENG
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realstories-tcl/playlist.m3u8
+#EXTINF:0,Drone TV -TCL
+#EXTGRP:ENG
+https://airvuz-dronetv-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Drone TV .CA -TCL
+#EXTGRP:ENG
+https://airvuz-dronetv-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Unexplained -TCL
+#EXTGRP:ENG
+https://gravitas-unexplained-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Docsville -TCL
+#EXTGRP:ENG
+https://amg01076-lightning-amg01076c2-tcl-us-2470.playouts.now.amagi.tv/playlist/amg01076-lightning-docsville-tclus/playlist.m3u8
+#EXTINF:0,Pulse -TCL
+#EXTGRP:ENG
+https://amg01076-lightning-amg01076c9-tcl-us-2480.playouts.now.amagi.tv/playlist/amg01076-lightning-pulse-tclus/playlist.m3u8
+#EXTINF:0,Museum TV -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtven-tcl/playlist.m3u8
+#EXTINF:0,Xploration Station -TCL
+#EXTGRP:ENG
+https://srpdigital-xplorationstation-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Xploration Station .CA -TCL
+#EXTGRP:ENG
+https://srpdigital-xplorationstation-1-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Escapes -TCL
+#EXTGRP:ENG
+https://escapes-escapes-2-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Documentary + -TCL
+#EXTGRP:ENG
+https://documentaryplus-documentaryplus-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Documentary + .CA -TCL
+#EXTGRP:ENG
+https://documentaryplus-documentaryplus-2-ca.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Dread TV -TCL
+#EXTGRP:ENG
+https://epicpictures-dreadtv-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Outdoor Action TV -TCL
+#EXTGRP:ENG
+https://careco-outdoor-action-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:0,Pac 12 -TCL (Geo)
+#EXTGRP:ENG
+https://amg00384-pac12fast-amg00384c1-tclideo-northamerica-409.playouts.now.amagi.tv/playlist/amg00384-pac12-pac12-tclideonorthamerica/playlist.m3u8
+#EXTINF:0,MTRSPRT 1 -TCL
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-tcl-ideo/playlist.m3u8
+#EXTINF:0,MTRSPRT 1 -TCL alt
+#EXTGRP:ENG
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-tcl/playlist.m3u8
+#EXTINF:0,Women's Sport Network
+#EXTGRP:ENG
+https://faststudios-womensnetwork-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,Ultimate Classic Wrestling -TCL
+#EXTGRP:ENG
+https://answermedia-ultimateclassicwrestling-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#EXTINF:0,Cops .CA -TCL
+#EXTGRP:ENG
+https://langleyproductions-cops-2-ca.tcl.wurl.tv/playlist.m3u8
